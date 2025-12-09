@@ -1,0 +1,18 @@
+food.csv
+ ├── food_category.csv (category_id → category name)
+ ├── food_nutrient.csv (fdc_id → nutrient_id, amount)
+ │     └── nutrient.csv (nutrient_id → nutrient name, unit)
+ ├── food_portion.csv (fdc_id → portion size info)
+ ├── food_attribute.csv (fdc_id → attributes like moisture loss, description)
+ ├── input_food.csv (ingredient breakdown)
+ └── survey_fndds_food.csv (for cooked/survey foods)
+
+Read the large CSVs with Spark
+
+Filter for survey / FNDDS (cooked / ready-to-eat) foods
+
+Join nutrient metadata and portion weights
+
+Select core nutrients (energy / protein / fat / carbs) and also leave a full-normalized nutrient pivot option
+
+Export a cleaned “wide” CSV / Parquet ready for analysis

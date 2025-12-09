@@ -1,0 +1,17 @@
+# Ignore all folders
+input/
+output/
+ml_output/
+sample/
+
+# Ignore large file types
+*.zip
+*.tar.gz
+*.tar
+*.mp4
+*.psd
+*.parquet
+*.pkl
+*.xlsx
+*.png
+*.csv
